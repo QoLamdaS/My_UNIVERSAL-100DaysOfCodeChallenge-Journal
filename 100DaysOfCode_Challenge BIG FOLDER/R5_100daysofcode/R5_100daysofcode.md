@@ -46,3 +46,10 @@ R5D6:
 - Today I'm busy studying for the end-of-term Advanced Maths exam in two days. Really insanely hard bro.
 - Just did a workout on the CyLab Security Academy REV/Pwn learning path.
 ![alt text](image-5.png)
+
+#100DaysOfCode
+R5D7:
+- Today I'm busy studying for the end-of-term Advanced Maths exam tomorrow. Really insanely hard.
+- Just Showed Up today by checking out CyLab Security Academy learning path Low-Level Binary Intro.
+![alt text](image-6.png)
+
