@@ -53,3 +53,7 @@ R5D7:
 - Just Showed Up today by checking out CyLab Security Academy learning path Low-Level Binary Intro.
 ![alt text](image-6.png)
 
+#100DaysOfCode
+R5D8:
+- I'm really exhausted due to studying advanced maths end-of-term exam today. Need to sleep earlier today.
+- Just showed up only today by creating account on ctftime.org website. I have no idea.
