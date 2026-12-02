@@ -57,3 +57,8 @@ R5D7:
 R5D8:
 - I'm really exhausted due to studying advanced maths end-of-term exam today. Need to sleep earlier today.
 - Just showed up only today by creating account on ctftime.org website. I have no idea.
+
+#100DaysOfCode
+R5D9:
+- I procrastinated a lot today lol. I feel really guilty and so exhausted right now.
+- Just showed up today by reading Python basic concepts.
