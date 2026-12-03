@@ -62,3 +62,10 @@ R5D8:
 R5D9:
 - I procrastinated a lot today lol. I feel really guilty and so exhausted right now.
 - Just showed up today by reading Python basic concepts.
+
+#100DaysOfCode
+R5D10:
+- Need to self-study Mandarin a lot for today.
+- Stuck a bit on the GDB Baby Step 2 CyLab Low Level Binary Intro learning path for reverse engineering category practice. So I'm peeking at hints a bit.
+![alt text](image-7.png)
+
