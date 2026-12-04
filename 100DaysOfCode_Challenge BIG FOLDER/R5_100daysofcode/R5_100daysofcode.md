@@ -69,3 +69,10 @@ R5D10:
 - Stuck a bit on the GDB Baby Step 2 CyLab Low Level Binary Intro learning path for reverse engineering category practice. So I'm peeking at hints a bit.
 ![alt text](image-7.png)
 
+#100DaysOfCode
+R5D11:
+- Self-studied Mandarin today.
+- Re-solved the GDB Baby Step 2 picoCTF challenge again. I still have no idea :)
+- Stucked on the GDB Baby Step 2 challenge picoCTF.
+![alt text](image-8.png)
+![alt text](image-9.png)
