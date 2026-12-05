@@ -76,3 +76,9 @@ R5D11:
 - Stucked on the GDB Baby Step 2 challenge picoCTF.
 ![alt text](image-8.png)
 ![alt text](image-9.png)
+
+#100DaysOfCode
+R5D12:
+- Today I'm very busy studying for the retest end-of-term maths exam in my high school.
+- Just Showed Up only for today by reading GDB debugger basics commands.
+
