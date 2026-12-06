@@ -82,3 +82,8 @@ R5D12:
 - Today I'm very busy studying for the retest end-of-term maths exam in my high school.
 - Just Showed Up only for today by reading GDB debugger basics commands.
 
+#100DaysOfCode
+R5D13:
+- Today I'm still so busy studying for the retest end-of-term maths exam in my high school tomorrow.
+- Just Showed Up only for today by reading GDB debugger basics commands againnn for REV.
+
