@@ -87,3 +87,10 @@ R5D13:
 - Today I'm still so busy studying for the retest end-of-term maths exam in my high school tomorrow.
 - Just Showed Up only for today by reading GDB debugger basics commands againnn for REV.
 
+#100DaysOfCode
+R5D14:
+- Just feel incredibly exhausted  and I really can't focus today. I don't know why.
+- Busy self-studying the Mandarin language.
+- Just Showed Up by reading GDB Baby Step 3 picoCTF challenge.
+
+
