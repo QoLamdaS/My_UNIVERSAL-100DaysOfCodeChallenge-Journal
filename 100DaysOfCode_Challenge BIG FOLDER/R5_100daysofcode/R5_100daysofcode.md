@@ -93,4 +93,9 @@ R5D14:
 - Busy self-studying the Mandarin language.
 - Just Showed Up by reading GDB Baby Step 3 picoCTF challenge.
 
-
+#100DaysOfCode
+R5D15:
+- Busy, intensely self-studying the Mandarin language. Feel tired for no reason.
+- Researching/googling about Kaggle Competition/Datathon. I'm searching for an IT competition to improve my resume hopefully.
+- Happy Learning!
+![alt text](image-10.png)
