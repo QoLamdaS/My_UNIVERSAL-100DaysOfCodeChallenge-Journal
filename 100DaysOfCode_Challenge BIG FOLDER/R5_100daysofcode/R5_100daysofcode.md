@@ -105,3 +105,8 @@ R5D16:
 - Today I'm busy with my school activities. Just showed up reading againg GDB Baby Step 3 picoCTF challenge, have no idea :)
 - I must take some days off from 11 December 2026, Friday - 14 December 2026, Monday, due to a school outbound trip camp. NOT LIE.
 ![alt text](image-11.png)
+
+#100DaysOfCode
+🧊R5D16🧊:
+- I must take some days off from 10 December 2026, Friday - 14 December 2026, Monday, due to a school outbound trip camp. NOT LIE SERIOUS.
+
