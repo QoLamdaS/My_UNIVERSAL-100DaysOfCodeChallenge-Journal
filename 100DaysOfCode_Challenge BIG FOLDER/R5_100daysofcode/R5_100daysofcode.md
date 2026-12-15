@@ -110,3 +110,8 @@ R5D16:
 🧊R5D16🧊:
 - I must take some days off from 10 December 2026, Friday - 14 December 2026, Monday, due to a school outbound trip camp. NOT LIE SERIOUS.
 
+#100DaysOfCode
+R5D17:
+- I'M BACK.
+- Just Showed Up today. I don't know why I'm really so busy today. I have no idea, honestly.
+![alt text](image-12.png)
