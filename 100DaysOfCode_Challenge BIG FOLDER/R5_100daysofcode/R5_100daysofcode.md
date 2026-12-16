@@ -115,3 +115,10 @@ R5D17:
 - I'M BACK.
 - Just Showed Up today. I don't know why I'm really so busy today. I have no idea, honestly.
 ![alt text](image-12.png)
+
+#100DaysOfCode
+R5D18:
+- Busy self-studying Mandarin all day. My top priority.
+- Just showed up again by reviewing the GDB debugger on Kali Linux basic commands.
+- Happy Learning!
+
