@@ -122,3 +122,9 @@ R5D18:
 - Just showed up again by reviewing the GDB debugger on Kali Linux basic commands.
 - Happy Learning!
 
+#100DaysOfCode
+R5D19:
+- Very busy self-studying Mandarin. My the top priority.
+- Just showed up again. Really tired and too lazy to do programming :]
+- Happy Learning!
+
