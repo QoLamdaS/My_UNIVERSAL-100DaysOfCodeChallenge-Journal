@@ -128,3 +128,9 @@ R5D19:
 - Just showed up again. Really tired and too lazy to do programming :]
 - Happy Learning!
 
+#100DaysOfCode
+R5D20:
+- Incredibly very busy self-studying Mandarin again. My the top priority.
+- Just showed up again. Really too lazy to do programming :]
+- Researching CTF or Kaggle Data Science competition on Instagram for my portfolio hopefully.
+
