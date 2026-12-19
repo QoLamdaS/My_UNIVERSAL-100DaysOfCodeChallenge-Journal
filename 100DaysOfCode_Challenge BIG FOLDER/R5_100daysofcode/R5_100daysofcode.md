@@ -134,3 +134,9 @@ R5D20:
 - Just showed up again. Really too lazy to do programming :]
 - Researching CTF or Kaggle Data Science competition on Instagram for my portfolio hopefully.
 
+#100DaysOfCode
+R5D21:
+- I'm incredibly so busy self-studying Mandarin again. My the top priority.
+- Showing Up by working out a bit General Skills easy picoCTF
+- Still researching CTF or Kaggle Data Science competition on Instagram.
+![alt text](image-13.png)
