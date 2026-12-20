@@ -140,3 +140,9 @@ R5D21:
 - Showing Up by working out a bit General Skills easy picoCTF
 - Still researching CTF or Kaggle Data Science competition on Instagram.
 ![alt text](image-13.png)
+
+#100DaysOfCode
+R5D22:
+- This Sunday having quality time with my family 🧺🌴🍽️🚗 👨‍👩‍👧‍👦 .
+- Just showed up researching a CTF or Kaggle Data Science competition on Instagram againnn.
+
