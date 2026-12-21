@@ -146,3 +146,8 @@ R5D22:
 - This Sunday having quality time with my family 🧺🌴🍽️🚗 👨‍👩‍👧‍👦 .
 - Just showed up researching a CTF or Kaggle Data Science competition on Instagram againnn.
 
+#100DaysOfCode
+R5D23:
+- I feel so guilty for procrastinating a lot for today.
+- Just showed up by researching a lil bit CTF or Kaggle Data Science competition on IG againnn.
+
