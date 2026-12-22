@@ -151,3 +151,9 @@ R5D23:
 - I feel so guilty for procrastinating a lot for today.
 - Just showed up by researching a lil bit CTF or Kaggle Data Science competition on IG againnn.
 
+#100DaysOfCode
+R5D24:
+- I want to completely overhaul my plain GitHub profile to significantly more beautiful one.
+- Honestly, I procrastinated because I got analysis paralysis in asking LLMs,really have no idea about the "suitable" template GitHub idea. TOO PERFECTIONISTIC MAYBE
+![alt text](image-14.png)
+![alt text](image-15.png)
