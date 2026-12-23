@@ -157,3 +157,11 @@ R5D24:
 - Honestly, I procrastinated because I got analysis paralysis in asking LLMs,really have no idea about the "suitable" template GitHub idea. TOO PERFECTIONISTIC MAYBE
 ![alt text](image-14.png)
 ![alt text](image-15.png)
+
+#100DaysOfCode
+R5D25:
+- Overhaul my GitHub profile for temporary.
+- Brainstorming software engineering project ideas and trying to get all the requirements and an MVP with the AI LLMs' assistance.
+- Today I'm really busy.
+![alt text](image-16.png)
+![alt text](image-17.png)
