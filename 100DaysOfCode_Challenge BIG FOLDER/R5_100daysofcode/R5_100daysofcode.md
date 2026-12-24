@@ -165,3 +165,13 @@ R5D25:
 - Today I'm really busy.
 ![alt text](image-16.png)
 ![alt text](image-17.png)
+
+#100DaysOfCode
+R5D26:
+- Finally, I fully completed and polished my personal side project "youtube-hanzi-companion-extension" from yesterday with the help of AI chats =)
+- You all can check my GitHub public repo here https://github.com/QoLamdaS/youtube-hanzi-companion-extension
+![alt text](image-18.png)
+![alt text](image-19.png)
+![alt text](image-20.png)
+
+
