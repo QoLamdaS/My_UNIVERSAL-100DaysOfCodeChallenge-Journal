@@ -174,4 +174,11 @@ R5D26:
 ![alt text](image-19.png)
 ![alt text](image-20.png)
 
+#100DaysOfCode
+R5D27:
+- Merry Xmas 2026 guys.
+- Just showed up. Having quality time with my family.
+- Today is just registering for the Datathon Kaggle competition from public university online.
+
+
 
