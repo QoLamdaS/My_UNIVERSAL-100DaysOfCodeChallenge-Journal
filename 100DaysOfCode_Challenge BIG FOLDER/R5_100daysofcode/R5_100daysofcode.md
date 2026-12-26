@@ -180,5 +180,11 @@ R5D27:
 - Just showed up. Having quality time with my family.
 - Today is just registering for the Datathon Kaggle competition from public university online.
 
+#100DaysOfCode
+R5D28:
+- Busy having quality time with my family 👨‍👩‍👧‍👦🚗🍽️🌴🧺.
+- Self-learning Kaggle Learn for the first time for a Data Science/Datathon competition from the public university "ITS".
+![alt text](image-21.png)
+![alt text](image-22.png)
 
 
