@@ -187,4 +187,11 @@ R5D28:
 ![alt text](image-21.png)
 ![alt text](image-22.png)
 
+#100DaysOfCode
+R5D29:
+- Busy again having quality time with my family on Sunday today👨‍👩‍👧‍👦🚗🍽️🌴🧺.
+- Completed registering Data Science Kaggle competition from ITS.
+- Just showed up by self-learning on Kaggle Learn.
+![alt text](image-23.png)
+
 
