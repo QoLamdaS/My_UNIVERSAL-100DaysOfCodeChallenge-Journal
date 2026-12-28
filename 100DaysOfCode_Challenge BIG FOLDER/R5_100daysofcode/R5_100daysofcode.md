@@ -194,4 +194,10 @@ R5D29:
 - Just showed up by self-learning on Kaggle Learn.
 ![alt text](image-23.png)
 
+#100DaysOfCode
+R5D30:
+- Today I'm busy self-studying Mandarin language for preparing my college in the future hopefully.
+- Just showed up again by self-learning on website Kaggle Learn specifically = Intro to Machine Learning exercise.
+![alt text](image-24.png)
+
 
