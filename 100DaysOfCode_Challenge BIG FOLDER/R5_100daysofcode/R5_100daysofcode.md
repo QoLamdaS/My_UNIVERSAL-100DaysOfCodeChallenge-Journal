@@ -200,4 +200,9 @@ R5D30:
 - Just showed up again by self-learning on website Kaggle Learn specifically = Intro to Machine Learning exercise.
 ![alt text](image-24.png)
 
+#100DaysOfCode
+🧊R5D31❄️: 29 December 2026, Tuesday🧊
+-> Reasons I missed that day because it was such a busy day for me in studying Mandarin, and I really forgot to do this journaling.
+-> Sorry! My bad :(
+
 
