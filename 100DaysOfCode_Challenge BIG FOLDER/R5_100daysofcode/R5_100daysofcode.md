@@ -205,4 +205,13 @@ R5D30:
 -> Reasons I missed that day because it was such a busy day for me in studying Mandarin, and I really forgot to do this journaling.
 -> Sorry! My bad :(
 
+#100DaysOfCode
+R5D31:
+- Just showed up today with completing a Kaggle Learn exercise in "Intro to  Machine Learning" course.
+- Busy studying Mandarin today.
+- Happy Learning!
+![alt text](image-25.png)
+![alt text](image-26.png)
+
+
 
