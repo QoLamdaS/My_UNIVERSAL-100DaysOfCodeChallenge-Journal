@@ -213,5 +213,11 @@ R5D31:
 ![alt text](image-25.png)
 ![alt text](image-26.png)
 
+#100DaysOfCode
+R5D32:
+- Busy having family time today for New Year's Eve 👨‍👩‍👧‍👦🍽️🧺.
+- Just showed up today by quick lookup reading Kaggle Learn website.
+- My last programming this year in 2026 =)
+![alt text](image-27.png)
 
 
