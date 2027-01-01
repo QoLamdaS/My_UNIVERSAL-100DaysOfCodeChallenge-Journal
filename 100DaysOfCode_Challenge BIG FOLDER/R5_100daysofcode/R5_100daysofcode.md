@@ -220,4 +220,12 @@ R5D32:
 - My last programming this year in 2026 =)
 ![alt text](image-27.png)
 
+#100DaysOfCode
+R5D33:
+- Busy self-studying Mandarin today.
+- Honestly for today I feel lazy to self-learn Kaggle Learn lol.
+- Completing a Kaggle Learn exercise in "Intro to Machine Learning" course.
+- Happy New Year 2027!
+![alt text](image-28.png)
+
 
